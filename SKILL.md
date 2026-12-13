@@ -96,6 +96,12 @@
 
 <!-- social-skill-improvements-nov-2026-only:end -->
 
+## House adaptation — how lugas works
+
+- Default the reporting period's timezone to Asia/Jakarta (WIB) — lugas's channels and posting slots all run on WIB — unless he names another timezone.
+- Every number in the report must come from the account's own connector data fetched in this run, tied to its post and period. If a metric is not returned, report it as unknown; never fill a gap from memory, a search result or a typical value.
+- Report briefly in casual Indonesian, leading with the answer and the deciding numbers. Do not end with an offer to analyze more; give the next step in the answer itself.
+
 ## Available connectors
 
 - [Instagram](/opt/hatch/connectors/instagram/CONNECTOR.md) for the user's posts, owned-post lifetime insights, account insights and metric definitions.
